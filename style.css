@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    min-width: 200px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+}
+#textBlock {
+    width: 100%;
+    margin: 10px 0;
+
+    > div {
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 34px;
+        line-height: 1.2;
+        padding: 7px 10px;
+        margin: 3px 0;
+        border-bottom: 1px gray solid;
+        background: rgb(244, 244, 244);
+    }
+}
+.buttons {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;
+
+    > button {
+        margin-right: 10px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+        padding: 0 15px;
+        height: 40px;
+        color: white;
+        font-weight: 600;
+        font-size: 15px;
+        background: #006ee4;
+        border: 1px gray solid;
+        outline: none;
+    }
+}
+#btn {
+    background: #00e400;
+}
+#image {
+    width: 500px;
+    height: 500px;
+}
